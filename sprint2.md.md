@@ -1,6 +1,7 @@
 # Summary for week 2
 
 ## Antoine
+I worked jointly with Jonas on the implementation of the firebase storage system. We figured out that the local storage could easily be enabled in firebase while keeping the same interface as with remote storage. The database can be accessed through a repository that does the interface making it easier to test or change the underlying implementation later on.
 
 ## Gabriel
 
