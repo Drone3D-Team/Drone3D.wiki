@@ -4,6 +4,11 @@
 I worked jointly with Jonas on the implementation of the firebase storage system. We figured out that the local storage could easily be enabled in firebase while keeping the same interface as with remote storage. The database can be accessed through a repository that does the interface making it easier to test or change the underlying implementation later on.
 
 ## Gabriel
+I started by removing the back button in register and login UI to use the android button. I then attempted to add Hilt in the project as it would simplify testing combined with Mockito.
+I followed some tutorials so I did not have much problems on the setup itself. Then I used Hilt to migrate the AuthenticationService into a module such that it became very easy to implement the logic of the register and login UIs.
+When I started writing the tests, I faced some issues with the dependencies. I struggled to find a working Mockito for android (I had to use mockito-android... but at the time, I didn't know that) I also got a hard time figuring out 
+how to create mocked Tasks to return in the mocked AuthenticationService.
+So I spend more time than expected on Hilt managing the dependencies and on the implementation on the login and register logic. Mostly spent on testing.
 
 ## Loïc
 I spent much time trying to fix the map code so that it works on the CI system and I could push my code from last week. I had to learn more about git secrets and how to hide private api keys on github. Then I also had to understand better how cirrus worked because I had to add a script to get and use the private key before building the project. I had way more problems than I expected and I clearly underestimated the work. However, I now understand better how the build and the CI works, which might be useful for the future. After that, I started to read Mapbox’s documentation to learn how to add markers on the map but I didn’t have time to implement it.
