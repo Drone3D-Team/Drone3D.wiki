@@ -17,6 +17,7 @@ I spent much time trying to fix the map code so that it works on the CI system a
 I implemented the firebase database of MappingMission in the form of a DAO. Once again, I have underestimated the time needed do test it. Even if the tests are passing in local this is not the case on cirrus, but since I already spent 10h+ this week, I'll keep working on that task next week.
 
 ## José
+I created the UI that displays the list of mapping missions. I tried to look at how to implement a search bar with a search function but it seemed a bit complicated and I would need more time for this. I also looked at how to show the current location of the user on the map but I did not have enough time to implement it.
 
 ## Nicolas
 I studied how to use the simulator given by Jonas Vautherin to emulate drones.
