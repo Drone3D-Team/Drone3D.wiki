@@ -6,6 +6,7 @@ I worked jointly with Jonas on the implementation of the firebase storage system
 ## Gabriel
 
 ## Loïc
+I spent much time trying to fix the map code so that it works on the CI system and I could push my code from last week. I had to learn more about git secrets and how to hide private api keys on github. Then I also had to understand better how cirrus worked because I had to add a script to get and use the private key before building the project. I had way more problems than I expected and I clearly underestimated the work. However, I now understand better how the build and the CI works, which might be useful for the future. After that, I started to read Mapbox’s documentation to learn how to add markers on the map but I didn’t have time to implement it.
 
 ## Jonas (Scrum Master)
 I implemented the firebase database of MappingMission in the form of a DAO. Once again, I have underestimated the time needed do test it. Even if the tests are passing in local this is not the case on cirrus, but since I already spent 10h+ this week, I'll keep working on that task next week.
