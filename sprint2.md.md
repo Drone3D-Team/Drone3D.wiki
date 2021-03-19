@@ -5,9 +5,9 @@ I worked jointly with Jonas on the implementation of the firebase storage system
 
 ## Gabriel
 I started by removing the back button in register and login UI to use the android button. I then attempted to add Hilt in the project as it would simplify testing combined with Mockito.
-I followed some tutorials so I did not have much problems on the setup itself. Then I used Hilt to migrate the AuthenticationService into a module such that it became very easy to implement the logic of the register and login UIs.
+I followed some tutorials, so I did not have many problems on the setup itself. Then I used Hilt to migrate the AuthenticationService into a module such that it became very easy to implement the logic of the register and login UIs.
 When I started writing the tests, I faced some issues with the dependencies. I struggled to find a working Mockito for android (I had to use mockito-android... but at the time, I didn't know that) I also got a hard time figuring out 
-how to create mocked Tasks to return in the mocked AuthenticationService.
+how to create mocked Tasks to return to the mocked AuthenticationService.
 So I spend more time than expected on Hilt managing the dependencies and on the implementation on the login and register logic. Mostly spent on testing.
 
 ## Loïc
