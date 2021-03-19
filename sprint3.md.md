@@ -6,10 +6,10 @@
 
 ## Loïc
 
-## Jonas (Scrum Master)
+## Jonas
 
 ## José
 
-## Nicolas
+## Nicolas (Scrum Master)
 
 ## Overall team
