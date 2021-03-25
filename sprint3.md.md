@@ -7,7 +7,9 @@ I helped Jonas fix some tests. Then I added the logout button on the MainActivit
 
 I then implemented a DroneData class that centralize all the Drone property that we will use and make sure they are correctly updated. I estimated this task to 4 hours, but it took me less time as I inspired a lot from the fly2find code, and it was very clear.
 
-Furthermore, I finally created a utility class to easily create Toasts from ui thread or any other thread. I spent one hour writting the class and another hour writing the test. I found a very useful ToastMatcher on stackoverflow which simplify the testing of toasts.
+Furthermore, I finally created a utility class to easily create Toasts from ui thread or any other thread. I spent one hour writing the class and another hour writing the test. I found a very useful ToastMatcher on stackoverflow which simplify the testing of toasts.
+
+To sum up, I failed to estimate correctly the time my tasks would take.
 
 ## Loïc
 
