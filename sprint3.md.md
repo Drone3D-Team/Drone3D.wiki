@@ -13,6 +13,9 @@ To sum up, I failed to estimate correctly the time my tasks would take.
 
 ## Loïc
 
+This week, I made it possible to show a mapping mission on the map using symbols for the different coordinates and linking them by lines. I also added a method which zoom on the mapping mission when we show it. I found that the documentation was not very clear on this subject and first used deprecated features (which seemed easier to use) and had to change the code to use the latest ones. This "lack" of documentation made me spend much time on tasks that were finally pretty easy. I also struggled to write tests and didn't manage to do them, because I didn't really know how to test private methods which change attributes of an activity class (how to call a private method and see if the attributes of the activity class have changed). In general, this made me understand that I still don't know much about Android Studio and that I should spend some time during my free time to learn and understand the basics better if I want to be more productive.
+Regarding my time estimate, I think that it was a bit better than the weeks before, except that I didn't expect to have problems with the testing which I underestimated.
+
 ## Jonas
 
 I fix the MappingMissionDao (to store MappingMission in firebase database). Then I linked it to the MappingMissionSelectionActivity which required adaptation in test of MainActivity, MapBox activity, and of course MappingMissionSelectionActivity. I also locked the screen orientation to vertical for login and register Activity. I finally added the license to the project.
