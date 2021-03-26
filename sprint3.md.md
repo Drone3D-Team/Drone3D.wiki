@@ -32,3 +32,5 @@ I created two activities to allow the user to write informations about a simulat
 I then adapted two classes from Fly2Find, DroneUtils and DroneInstanceProveder, to allow them to work with our implementation, and to make them do what we need for our application.
 
 ## Overall team
+
+During this sprint, we began the implementation of the drone and continued the implementation of the map and the mapping missions, but we had multiple problems in the test or didn't have time to test multiple tasks. We still have to improve ourselves to take this time into account when we assign time to the tasks.
