@@ -2,6 +2,8 @@
 
 ## Antoine
 
+This week, I designed a function that could take a rectangle and output the flight pattern to map this area. I found out that I needed the camera aperture angle to be able to compute the projected image on the ground which is still unknown. I sent an email to Jonas Vauterin who told me that he will make these values available through the API. I spent a lot of time looking for a library that would help me create such missions but found none that satisfied me. As a result, I created a Point and Vector class that would help me do the geometric transformations to build the mapping mission. Building everything from scratch took me more time than expected and I had no time to test the new features.
+
 ## Gabriel
 I helped Jonas fix some tests. Then I added the logout button on the MainActivity. But I had trouble making it work, so I spent some time remaking the layout of the main activity to fit the needs. I then spent another lot of time figuring out how to recreate an activity inside a test such that it took into account mocked data at creation. I estimated this task at 1 hour but spent three. Mostly learning complexe andoird layout and test states.
 
