@@ -20,7 +20,7 @@ Regarding my time estimate, I think that it was a bit better than the weeks befo
 
 ## Jonas
 
-I fix the MappingMissionDao (to store MappingMission in firebase database). Then I linked it to the MappingMissionSelectionActivity which required adaptation in test of MainActivity, MapBox activity, and of course MappingMissionSelectionActivity. I also locked the screen orientation to vertical for login and register Activity. I finally added the license to the project.
+I fix the MappingMissionDao (to store MappingMission in firebase database). Then I linked it to the MappingMissionSelectionActivity which required adaptation in test of MainActivity, MapBox activity, and of course MappingMissionSelectionActivity. I also locked the screen orientation to vertical for login and register Activity. I'm still waiting for all other PR from this sprint to be merged to add copyright header to all files consistently along with the license.
 
 ## José
 
