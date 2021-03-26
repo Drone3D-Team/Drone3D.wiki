@@ -24,6 +24,8 @@ I fix the MappingMissionDao (to store MappingMission in firebase database). Then
 
 ## José
 
+This week, I had to implement the functionality that shows the phone location on the map. I created a LocationComponentManager class that asks the user for permission and sets the location options. Then in ItineraryCreateActivity, I just have to call a method to show the location. The main problem I had is that I had a bug where onPermissionResult was not called when the user grants or not the permission but I was able to fix it. The other problem I still have is that the code coverage for LocationComponentManager is very low because all the code that deals with the permissions isn't tested because espresso cannot interact with android popups (in this case, the one that asks for permission). There may be a solution to it but I would need more time to fix it.
+
 ## Nicolas (Scrum Master)
 
 I created two activities to allow the user to write informations about a simulation to allow the app to connect to it, or to disconnect from it.
