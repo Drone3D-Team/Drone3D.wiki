@@ -24,4 +24,7 @@ I fix the MappingMissionDao (to store MappingMission in firebase database). Then
 
 ## Nicolas (Scrum Master)
 
+I created two activities to allow the user to write informations about a simulation to allow the app to connect to it, or to disconnect from it.
+I then adapted two classes from Fly2Find, DroneUtils and DroneInstanceProveder, to allow them to work with our implementation, and to make them do what we need for our application.
+
 ## Overall team
