@@ -2,6 +2,8 @@
 
 ## Antoine
 
+This week, I implemented a mapping mission creator that takes as input a starting point, a mapping parallelogram and the projected camera images length/width and generates the list of coordinates where the drone should take photos. Through my conversation with Jonas Vautherin, he gave me the formula used to computed the projected images using the camera properties provided by the drone API. An issue I found is that all our computations assume we work with meters but the activities will get coordinates on the map in LatLong. The next steps should be to access the camera properties of the drone and convert the latLong to meters to compute the mapping mission and then convert back the points in latLong. Those steps could be implemented as a service that will ask the drone provider the camera specific values, do the conversion of latLong to meters and return a latLong mapping mission.
+
 ## Gabriel
 
 I first started a major review of the codebase, cleaning up small things that were left at the start of the project as we were discovering Android and Kotlin.
