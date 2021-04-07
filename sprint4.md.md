@@ -19,6 +19,8 @@ So I spend my 8 hours on my first two tasks and could not work on my third one.
 
 ## José
 
+I did the testing of the LocationPermissionManager used in ItineraryCreateActivity. The main problem was that the permissions were given as soon as the tests started. I tried to find a way to remove those permissions and find why they were given at launch but I found nothing successful. Then I tried to create tests that would test the methods even if the permission was already given. At the end, I was able to achieve 80% coverage but I took me a lot more time than expected because I try many different things to find a way to make it work.
+
 ## Nicolas 
 
 ## Overall team
