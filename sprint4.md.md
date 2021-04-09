@@ -25,4 +25,7 @@ I did the testing of the LocationPermissionManager used in ItineraryCreateActivi
 
 ## Nicolas 
 
+I first modified the function who connects a simulation to allow for the connection of a drone. That took me a bit more time than I thought it would, but I didn't meet any problem.
+Then I began to implement the activity who shows the drone on the map while it is in mission. I based myself on MapActivity.kt from Fly2Find, and removed all unnecessary elements while adapting it to our project. It took a bit more time than I thought and then I met some problems while writing the tests that I couldn't fix. Near the end of the sprint, Gabriel pushed some heavy modifications of the DroneData implementation, and as I based my work on it to get the informations of the drone, I choose to stop myself here rather that adapt my implementation again because I had already done a lot of work on the activity and didn't have time to adapt the whole class before the end of the sprint.
+
 ## Overall team
