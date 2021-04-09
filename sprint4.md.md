@@ -24,6 +24,8 @@ I underestimated the work a lot, especially the testing which was the part that 
 
 ## Jonas
 
+This week, I was assigned the UI of mapping mission creation. As I was starting I realized the extent of the task which was not doable in 8 hours. So we agreed that I should instead create the UI to save the mission once it was created and then link it to the activity that creates the mission. As it was my first non trivial activity creation I had some difficulties with the constraints. Once the implementation was done I had some difficulties to merge the branches, indeed some major changes in the file organization had been done since the creation of the branches. Which resulted in no auto-merging, it was also the first time I had to merge branches mannually. It took me some times and trials to sort it out but I think I finally succeded. I assigned to my self the study how to split the task we had to delay for the next week.
+
 ## José
 
 I did the testing of the LocationPermissionManager used in ItineraryCreateActivity. The main problem was that the permissions were given as soon as the tests started. I tried to find a way to remove those permissions and find why they were given at launch but I found nothing successful. Then I tried to create tests that would test the methods even if the permission was already given. At the end, I was able to achieve 80% coverage but I took me a lot more time than expected because I try many different things to find a way to make it work.
