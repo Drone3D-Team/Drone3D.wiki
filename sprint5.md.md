@@ -6,6 +6,11 @@
 
 ## Loïc 
 
+This week, I first linked the activity which shows a mission and the one that Nicolas was creating which shows a drone on a map. For that, I had to check that a drone was connected and if it was the case activate a button to launch the other activity.
+Then, I had to find a solution to transform lat/lng coordinates into 2D to bind the creation of mapping missions on the map and the code from Antoine which plans where all the photos should be taken. We thought that this wouldn’t be a big concern and that there should exist good way to do it, but in practice, this was way harder than expected, because there exists no isometric mapping from a sphere to a 2D plane. I read many articles about different projections (Equirectangular projection, Universal Transverse Mercator (UTM), …) but didn’t find anything really easy to use and implement. The UTM seems to be the most common, but I didn’t find libraries implementing it and it seems quite complicated. Furthermore, it doesn’t directly map to a 2D plane, it maps to different zones and if we have to compute distances between 2 different zones, we would have to remap the points, which is not really convenient.
+
+I didn’t have any issue with my first task and was able to test quite easily now that I’m a bit more used to doing it. However, I thought that the second task would be easy, which wasn’t the case and I spent most of my time reading articles, without finding a solution that I found good.
+
 ## Jonas
 
 I started by adjusting the firebase database access rules that let by default everyone read and write to the database. Then I finished implementing the linking between creating and saving a mapping mission. Finally I spent quite some time building an architecture for UI for creating mission. Since Fly2Find had very similar functionality I end up refactoring and adapting their design to our project. I went further than what was planned on my task by starting to implementing it. I will continue and test it next week.
