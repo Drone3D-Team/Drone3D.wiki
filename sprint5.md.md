@@ -2,6 +2,9 @@
 
 ## Antoine (Scrum Master)
 
+This week, I had to connect the drone with the mapping mission builder. To build a mapping mission we need to know what is the dimension of the projected image to the ground. This dimension depends on the height of the flight as well as on diverse camera properties such as its focal length. Before, those properties had to be hardcoded but they are know provided by the drone thanks to a new MAVSdk version uploaded by Jonas Vauterin. From those values and using formulas provided by Pix4D we can 
+My task was in itself not very long to code but testing it took more time than expected. After we find a solution with Loïc to convert LatLng to a 2D mapping, we will finally have a fully functional mapping mission module.
+
 ## Gabriel
 
 ## Loïc 
