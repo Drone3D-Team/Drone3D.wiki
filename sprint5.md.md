@@ -6,6 +6,12 @@ This week, I had to connect the drone with the mapping mission builder. To build
 My task was in itself not very long to code but testing it took more time than expected. After we find a solution with Loïc to convert LatLng to a 2D mapping, we will finally have a fully functional mapping mission module.
 
 ## Gabriel
+I started by adding new LiveData to DroneData that provide more informations about the camera, it went flowless.
+I then reworked the MappingMissionSelection activity such that it uses RecyclerView. At first I though it would be easy, but I was sure I would stumbled apon an issue. 
+Which I did so the estimated time was right. I struggled to understand how the adpater exactely showed views and the fix was just by setting a layout manager to the recycler view.
+
+After that, my help was needed and we changed my scrum tasks such that I helped Nicolas refactoring the DroneService and setting up tests.
+I also helped Antoine with Hilt and how to write tests for Hilt services.
 
 ## Loïc 
 
