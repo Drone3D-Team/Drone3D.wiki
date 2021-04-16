@@ -2,10 +2,11 @@
 
 ## Antoine (Scrum Master)
 
-This week, I had to connect the drone with the mapping mission builder. To build a mapping mission we need to know what is the dimension of the projected image to the ground. This dimension depends on the height of the flight as well as on diverse camera properties such as its focal length. Before, those properties had to be hardcoded but they are know provided by the drone thanks to a new MAVSdk version uploaded by Jonas Vauterin. From those values and using formulas provided by Pix4D we can 
+This week, I had to connect the drone with the mapping mission builder. To build a mapping mission we need to know what is the dimension of the projected image to the ground. This dimension depends on the height of the flight as well as on diverse camera properties such as its focal length. Before, those properties had to be hardcoded but they are know provided by the drone thanks to a new MAVSdk version uploaded by Jonas Vauterin. From those values and using formulas provided by Pix4D we can than compute the dimension of the projected image.
 My task was in itself not very long to code but testing it took more time than expected. After we find a solution with Loïc to convert LatLng to a 2D mapping, we will finally have a fully functional mapping mission module.
 
 ## Gabriel
+
 I started by adding new LiveData to DroneData that provide more informations about the camera, it went flowless.
 I then reworked the MappingMissionSelection activity such that it uses RecyclerView. At first I though it would be easy, but I was sure I would stumbled apon an issue. 
 Which I did so the estimated time was right. I struggled to understand how the adpater exactely showed views and the fix was just by setting a layout manager to the recycler view.
@@ -32,6 +33,8 @@ This week, I had to create a search bar for the mapping missions. I started by a
 
 I began by finishing the class I couldn't finish last sprint, and it took me more time than I thought it would. Then I changed the way the function checking wether a drone is connected or not to remove a variable that we could avoid.
 I had problems when writing the tests for both of these tasks, and Gabriel did a lot of work to help me, and passed after me on the function checking if the drone is connected to upgrade it a bit more.
-I finally reorganised the file strings.xml to make it easier to read and to find the needed string when wirting a function.
+I finally reorganised the file strings.xml to make it easier to read and to find the needed string when writing a function.
 
 ## Overall team
+
+Overall, this week was very focused on the backend of the application and worked hard on it this week. Gabriel was a great help for debugging tests and explaining the Hilt interface. We have gained reactiveness on communications and now when someone has an issue, the team is very reactive to help it. For next week, we hope to be able to let the user create a mapping mission on the map by dragging points which will mark a big milestone in the app development.
