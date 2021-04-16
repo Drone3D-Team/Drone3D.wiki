@@ -17,6 +17,8 @@ I started by adjusting the firebase database access rules that let by default ev
 
 ## José
 
+This week, I had to create a search bar for the mapping missions. I started by adding a searchView to the activity. Then I used to use firebase queries to retrieve only the missions that I wanted and showed them to the user. The problem I had is that the queries give me all the missions instead of only those requested. I still could not find why it does that.
+
 ## Nicolas 
 
 I began by finishing the class I couldn't finish last sprint, and it took me more time than I thought it would. Then I changed the way the function checking wether a drone is connected or not to remove a variable that we could avoid.
