@@ -19,4 +19,8 @@ I started by adjusting the firebase database access rules that let by default ev
 
 ## Nicolas 
 
+I began by finishing the class I couldn't finish last sprint, and it took me more time than I thought it would. Then I changed the way the function checking wether a drone is connected or not to remove a variable that we could avoid.
+I had problems when writing the tests for both of these tasks, and Gabriel did a lot of work to help me, and passed after me on the function checking if the drone is connected to upgrade it a bit more.
+I finally reorganised the file strings.xml to make it easier to read and to find the needed string when wirting a function.
+
 ## Overall team
