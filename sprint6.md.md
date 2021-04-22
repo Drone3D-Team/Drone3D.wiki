@@ -11,6 +11,9 @@
 
 ## Jonas
 
+I first tried to solve the drag bug but without success. The problem is that as soon as we draw something on the map, the drag operation is stopped. So the "draw" of MapboxAreaBuilderDrawer is causing the problem. I tried several things: delegate the drawing to another thread but the drawing must be executed by the UIThread, update the area only at the end of the move action, but this creates a loop. Apparently there are known problems with the new version of Mapbox. So I tried downgrading to the same version of Fly2Find where there is no such problem, but again without success, but this is still the route I would recommend for further research into this bug.
+
+I then added a basic test for the mission creation implementation I developed last week. I had trouble because I couldn't find any documentation on how to test and automatically trigger events on mapbox.
 
 ## José (Scrum Master)
 
