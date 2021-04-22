@@ -14,7 +14,7 @@ So I spend more time than expected on Hilt managing the dependencies and on the 
 I spent much time trying to fix the map code so that it works on the CI system and I could push my code from last week. I had to learn more about git secrets and how to hide private api keys on github. Then I also had to understand better how cirrus worked because I had to add a script to get and use the private key before building the project. I had way more problems than I expected and I clearly underestimated the work. However, I now understand better how the build and the CI works, which might be useful for the future. After that, I started to read Mapbox’s documentation to learn how to add markers on the map but I didn’t have time to implement it.
 
 ## Jonas (Scrum Master)
-I implemented the firebase database of MappingMission in the form of a DAO. Once again, I have underestimated the time needed do test it. Even if the tests are passing in local this is not the case on cirrus, but since I already spent 10h+ this week, I'll keep working on that task next week.
+I implemented the MappingMission firebase as a DAO. Again, I underestimated the time needed to test it. Even though the tests run locally it's not the case on cirrus, but as I've already spent more than 10 hours this week, I'll continue working on this task next week.
 
 ## José
 I created the UI that displays the list of mapping missions. I tried to look at how to implement a search bar with a search function but it seemed a bit complicated and I would need more time for this. I also looked at how to show the current location of the user on the map but I did not have enough time to implement it.
