@@ -23,7 +23,7 @@ I didn’t have any issue with my first task and was able to test quite easily n
 
 ## Jonas
 
-I started by adjusting the firebase database access rules that let by default everyone read and write to the database. Then I finished implementing the linking between creating and saving a mapping mission. Finally I spent quite some time building an architecture for UI for creating mission. Since Fly2Find had very similar functionality I end up refactoring and adapting their design to our project. I went further than what was planned on my task by starting to implementing it. I will continue and test it next week.
+I started by adjusting the Firebase database access rules that allow everyone to read and write to the database by default. Then I finished implementing the link between creating and saving a mapping mission. Finally, I spent some time building an architecture for the mission creation user interface. As Fly2Find had very similar functionality, I ended up refactoring and adapting their design to our project. I went further than I had planned in my task by starting to implement it. I will continue and test it next week.
 
 ## José
 
