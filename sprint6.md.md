@@ -21,5 +21,8 @@ My first task was to finish the implementation of the search bar in the MappingM
 
 ## Nicolas 
 
+First I corrected a bug happening when an user tried to login or register with empty email or password. It didn't take too much time, but took more than I thought it would because I had to do the work twice, for the login and for the register.
+Then I began to work on bugs happening while trying to connect a drone. I found three : the app didn't keep the drone in memory, the app accepted garbage ip and port for the simulation, and the app had no timeout when connecting a drone or a simulation. The first two were easily corrected, but I had a big problem with the thread when trying to correct the third, that I could correct only when José found the solution to the same problem for the progress bar.
+Finally I implemented a button allowing the user to delete a mapping mission, and that took less time than I thought it would.
 
 ## Overall team
