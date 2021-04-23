@@ -32,3 +32,5 @@ Then I began to work on bugs happening while trying to connect a drone. I found 
 Finally I implemented a button allowing the user to delete a mapping mission, and that took less time than I thought it would.
 
 ## Overall team
+
+This week, the team was focused on improving already implemented functionalities and fixing bugs. Now we are able to create a mapping mission be selecting points on the map. We can search a mapping missions name and then delete it. Now when we want to connect to a drone or simulation, the interface is more responsive. Some of us had difficulties solving problems during their task but there was always someone to help and almost everything went well.
