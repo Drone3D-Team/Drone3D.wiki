@@ -2,6 +2,7 @@
 
 ## Antoine
 
+This week, Loïc and I worked on the connection of the MappingMissionBuilder with requires meters and the rest of the code that uses LatLng. To solve this problem, we had to find a good bijective projection from LatLng to meters. As no good isometric (distance-preserving) projection exist from LatLng to meters, we decided that each projection would be local to an origin in LatLng. This had the advantage to provide a great accuracy for points close (within 10km) to the origin which is exactly what we need because mapping missions will not span over 100 of kilometres. Having this issue solved, we had little problems with the implementation except few edge cases when the LatLng goes from 180 to -180, etc.
 
 ## Gabriel
 I decided to finish the drone service implementation by adding the interface between the drone and the app that handles the mission. I used the fly2find project as a basis as they already did it. But I cleaned the code and adapted it to our service system.
