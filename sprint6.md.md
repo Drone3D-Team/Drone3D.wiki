@@ -4,7 +4,9 @@
 
 
 ## Gabriel
+I decided to finish the drone service implementation by adding the interface between the drone and the app that handles the mission. I used the fly2find project as a basis as they already did it. But I cleaned the code and adapted it to our service system.
 
+I also helped Nicolas fixing some bugs.
 
 ## Loïc 
 
