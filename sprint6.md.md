@@ -8,6 +8,9 @@
 
 ## Loïc 
 
+The objective of this week was to find a good way to project point on a sphere in latlng to a plane with x,y coordinates in meters. I had already spent some time last week to read articles about it, but I hadn’t found any solution that seemed to be good for our project. We worked with Antoine and came out with an idea which is to do a mapping in local area only, using the distance function between latlng. This has the advantage to be quite easy to implement, to be compatible with our existing code and to have very small errors in small areas (like the ones we will use in this project). We then implemented it and it took a bit less time than expected, since no major problems occured and the writing of tests went smoothly. Since I had a bit more time than expected, I tried to help a bit Jonas with his problem by letting him use the older version of mapbox and trying to understand why the dragging was not working as expected.
+
+My time estimation was pretty good this week and I didn’t have any major problem.
 
 ## Jonas
 
