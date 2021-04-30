@@ -9,6 +9,9 @@ Finally, I did almost all my work on the Thursday with was a bit late to have th
 
 ## Loïc 
 
+This week, I first had to make possible for unlogged users to access the shared mapping missions and launch them. I took me some time because I hadn’t worked much on the authentication part of the code and I had to understand it. It was finally not very complicated changes, but I also had a problem with a setting of Firebase which I had to change and I took me some time to see that the error came from there and not from my code.
+Then, I wanted to make the app usable in offline mode. We thought that it would just be some minor changes, but there are quite many things to do and it would be some work for more than 1 person/ more than 1 week. Therefore I read the documentation and thought about how to separate it instead of starting coding since there was too much.
+
 ## Jonas
 
 ## José 
