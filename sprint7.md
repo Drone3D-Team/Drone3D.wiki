@@ -6,6 +6,16 @@ This week, my two main tasks where to resolve bugs the app has. The first bug ha
 Finally, I did almost all my work on the Thursday with was a bit late to have the time to discuss with my teammates on how to solve some of my issues. 
 
 ## Gabriel (Scrum Master)
+This week, I decided to work of the drone and polish everything to have a working simulated drone. (We cannot test it on a real drone as we have none)
+I started rather quickely by fixing the Activity opening but then faced my first issue: the video input could not be read by android.
+I started by adding the VLC android lib but after a some time working on it, I discovered that android provided C libraries. But the shared library as the same name for every versions of it.
+And VLC uses version 21 while mavsdk (the drone library) uses version 22. So they are to my knowledge completely incompatible.
+
+I decided to disable the video for now and find a valid rtsp stream interpreter library later.
+
+I then realized that the drone executor was not dispatching the missions correctly, so I wrote an indenpendent worksheet to test if the procedure was correct.
+And it was, the same code made the drone executor worked on an independent project.
+So I could not finish my task and will continue it next week to explore this issue.
 
 ## Loïc 
 
