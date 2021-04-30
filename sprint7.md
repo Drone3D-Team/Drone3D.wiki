@@ -21,5 +21,7 @@ For the second task, I had a feedback when the user save a mission to be more in
 ## José 
 
 ## Nicolas 
+This week I first corrected a bug allowing any user to delete any mapping mission. I didn't met any problem, but I couldn't merge my pr because I only added 4 lines of code, and one of them could not be tested, so I decided to push all my work at the same time.
+Then I worked on a way to stop the MissionInProgressActivity once the drone is back to the launch or the user after having finished the mission or when a button is pressed. It was hard, and I had a lot of help from Gabriel to write the tests, and because of a headache had to write a test on friday morning to have enough coverage to create a PR.
 
 ## Overall team
