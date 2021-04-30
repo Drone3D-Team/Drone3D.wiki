@@ -26,7 +26,7 @@ Then, I wanted to make the app usable in offline mode. We thought that it would 
 
 This week my two tasks were to keep searching a solution for a the bug of non-dragable points on mapbox and to give feedback to the user when he saves a mission. 
 For the first one thanks to Bastien, who explained to me that the manager with the objects we wanted to drag had to be the last one instantiated, I was able to fix this bug with only two more hours instead of the planned four.
-For the second task, I had a feedback when the user save a mission to be more intuitive. To display a toast when the mission is save with success, I had to modifiy to the firebase interface for mapping mission. I also added an automatic return to the porevious activity when the mission is saved. I had quite a few difficulty testing this return before to find a way to test it. I chose to return to the mapping mission creation instead of the main activity as it is more intuitive to me. I had to refractor firebase implementation to please code climate as well. With all this unexpected sub tasks, I had to spend two more hours than planned, but it was perefct since my other task left me a two hours gap in my planning.
+For the second task, I had a feedback when the user save a mission to be more intuitive. To display a toast when the mission is save with success, I had to modifiy to the firebase interface for mapping mission. I also added an automatic return to the porevious activity when the mission is saved. I had quite a few difficulty testing this return before to find a way to test it. I chose to return to the mapping mission creation instead of the main activity as it is more intuitive to me. I had to refractor firebase implementation to please code climate as well. With all this unexpected sub tasks, I had to spend two more hours than planned, but it was perfect since my other task left me a two hours gap in my planning.
 
 ## José
 
@@ -37,3 +37,5 @@ This week I first corrected a bug allowing any user to delete any mapping missio
 Then I worked on a way to stop the MissionInProgressActivity once the drone is back to the launch or the user after having finished the mission or when a button is pressed. It was hard, and I had a lot of help from Gabriel to write the tests, and because of a headache had to write a test on friday morning to have enough coverage to create a PR.
 
 ## Overall team
+
+Overall, we did a great job but are facing some issues that block some features. We will work on them and provide a great app soon.
