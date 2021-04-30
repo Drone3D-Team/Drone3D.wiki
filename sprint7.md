@@ -14,6 +14,10 @@ Then, I wanted to make the app usable in offline mode. We thought that it would 
 
 ## Jonas
 
+This week my two tasks were to keep searching a solution for a the bug of non-dragable points on mapbox and to give feedback to the user when he saves a mission. 
+For the first one thanks to Bastien, who explained to me that the manager with the objects we wanted to drag had to be the last one instantiated, I was able to fix this bug with only two more hours instead of the planned four.
+For the second task, I had a feedback when the user save a mission to be more intuitive. To display a toast when the mission is save with success, I had to modifiy to the firebase interface for mapping mission. I also added an automatic return to the porevious activity when the mission is saved. I had quite a few difficulty testing this return before to find a way to test it. I chose to return to the mapping mission creation instead of the main activity as it is more intuitive to me. I had to refractor firebase implementation to please code climate as well. With all this unexpected sub tasks, I had to spend two more hours than planned, but it was perefct since my other task left me a two hours gap in my planning.
+
 ## José 
 
 ## Nicolas 
