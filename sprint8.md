@@ -2,7 +2,9 @@
 
 ## Antoine
 
-## Gabriel 
+## Gabriel
+I spent my estimated 3 hours on improving the mission execution system. But I was not happy with the result as it was not using RxJava well. So I decided with my scrum master to spend more time polishing the system rather than rushing it and having to fix bugs later.
+This mean that I could ony finish one of my two assigned tasks. But this is for the greater good. 
 
 ## Loïc 
 This week, we worked together with Antoine on the offline management of the map. For that, we first thought about the overall architecture that we wanted and we planned and divided the work. After that, Antoine worked on the « backend » and the class to save/delete/manage and I worked more on the frontend by creating the UI with all the elements and the layouts. It took me some time to understand well how the constraints worked, but I managed to do everything that I wanted. After that, I created an Adapter and a Holder for the RecyclerView that we wanted to use for the saved regions.
