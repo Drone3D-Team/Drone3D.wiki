@@ -2,6 +2,8 @@
 
 ## Antoine
 
+This week, I worked on with Loïc on the offline map management. I worked on the interface with MapBox offline manager that allows us to manage the downloaded offline maps. This implemented interface now allows an activity to download and delete a region as well as see the remaining offline space (counted in tiles). I did not manage to test my part as it required a MapBoxMap that I could not mock because it is a final class provided by MapBox. As a result, we decided with Loïc to wait for us to finish the implementation of the activities and use them to test the components.
+
 ## Gabriel
 I spent my estimated 3 hours on improving the mission execution system. But I was not happy with the result as it was not using RxJava well. So I decided with my scrum master to spend more time polishing the system rather than rushing it and having to fix bugs later.
 This mean that I could only finish one of my two assigned tasks. But this is for the greater good. 
