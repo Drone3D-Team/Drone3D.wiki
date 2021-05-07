@@ -15,5 +15,9 @@ I implemented a parallelogram area and builder using the model provided by Geome
 ## José 
 
 ## Nicolas 
+I first implemented a check to stop the users to start a mission when the drone is too far from it.
+I then implemented live datas during the missions to show informations to the user. I based myself on another branch because there were changes in the DroneData and I used it.
+Lastly I made some changes in our code based on the review of the assistants.
+I met problems because some tests written by other in our group didn't work every time, but nothing more.
 
 ## Overall team
