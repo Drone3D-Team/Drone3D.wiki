@@ -14,4 +14,6 @@ I defined and implemented a weatherService that provides a weather report about 
 
 ## Nicolas (Scrum Master)
 
+I corrected a bug crashing the application when oppening a non-empty mission while no drone was connected. Then I used the work of Jonas to implement a warning for the user when the weather is dangerous to fly the drone, and created an activity giving more details about the weather to the user. My time estimation for this sprint was correct.
+
 ## Overall team
