@@ -3,6 +3,20 @@
 ## Antoine
 
 ## Gabriel
+This week I started by fixing the issue where the drone was getting stuck after the first mission.
+I realised that it was the PX4 secturity that disarm the drone automatically after a while if it was armed without taking off.
+The weird part is that it is taking off, just too late. So I think the simulation is too slow or something like that.
+I refactored the code to be easier to read and added a user feedback in case the drone was disarmed before taking off.
+From my testings, if it fails, trying again works.
+
+I lost a lot of time waiting for the simulations to run so I spent more time than expected as each hypothesis needed 20 mins to be tested.
+
+I then attempt to get the video steam of the drone (again). I started by searching the web to find a library that did not use C code. I found IJKPlayer, but it could not receive rstp streams.
+I then attempt to build VLClib myself with the ndk 22. But fter 45 mins of compilation, it failed and as I have no idea how the C part works, I went back to searching.
+I found exoplayer that seemed great. As it is the "new" player for android after ijkplayer. But it couldn't decode rtsp streams either.
+BUT! I found in the issues that I was not the only looking for rtsp on exoplayer and someone even made a fork and added its own implementation of rtsp (which is not merged with main for some reasons)
+I pulled it and compiled it myself and... it worked !
+I expected to spend 5 hours on the part, and I was right to expect that much. It was a real roller coster.
 
 ## Loïc 
 
