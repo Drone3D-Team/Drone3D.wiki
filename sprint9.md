@@ -41,3 +41,5 @@ I tried to fetch the photos taken by the drone. I had two options to achieve the
 I corrected a bug crashing the application when opening a non-empty mission while no drone was connected. Then I used the work of Jonas to implement a warning for the user when the weather is dangerous to fly the drone, and created an activity giving more details about the weather to the user. My time estimation for this sprint was correct.
 
 ## Overall team
+
+This sprint we were able to finish a lot of improvements on our app. Finishing the access to the offline map, creating some support to get information on the weather, and correcting some bugs.
