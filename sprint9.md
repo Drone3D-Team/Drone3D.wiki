@@ -2,6 +2,10 @@
 
 ## Antoine
 
+With Loïc, we again worked on downloading the offline map. After lots of trials and errors, we figured out that downloading too big of a map lead to a crash of the application even thought the max tile count exception was never thrown. After this bug was resolved, linking the UI with the MapSaver was not very hard but testing was more of an issue. We each managed to test our parts individually, with Loïc testing the UI and myself testing the MapSaver. However, they seemed to be concurrency issues with Cirrus CI that lead to errors in the test when they where both launched at the same time as they where both physically downloading maps as we did not manage to mock MapSaver due to the fact that the API for OfflineRegion does not provide any constructor. As a result, we decided to remove the MapSaverTest class I wrote and rely on the UI tests to also test the backend. 
+My secondary task was to modify the drone's flight path for it not to take pictures while it is making his U-turn. This implied a huge modification on the entire app so I made a draft PR and we decided with Jonas to refactor the entire code base for the next sprint.
+Solving all those bugs and making the test work took me much more time than expected for a total of 14h. On the good side, this sprint task really added something valuable to the app which is great.
+
 ## Gabriel
 This week I started by fixing the issue where the drone was getting stuck after the first mission.
 I realized that it was the PX4 security that disarm the drone automatically after a while if it was armed without taking off.
