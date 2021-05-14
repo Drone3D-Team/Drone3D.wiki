@@ -30,8 +30,10 @@ I defined and implemented a weatherService that provides a weather report about 
 
 ## José
 
+I tried to fetch the photos taken by the drone. I had two options to achieve their, either I access the FTP server of the drone and download the photos from there or I get a list of the photos as CaptureInfo of the camera and then download the photo from a URL. I did not find how I could do the first options because MAVsdk did not have a function that allows me to download a file. For the second option, I tried to implement some of it and test it but for some reason, it seems that no photo was taken by the drone. After some hours of trying to fix it. I asked help from Jonas Vautherin who gave me an example were he takes a photo and can get it and that works for him. I did not have time to try this method as I got it yesterday night.
+
 ## Nicolas (Scrum Master)
 
-I corrected a bug crashing the application when oppening a non-empty mission while no drone was connected. Then I used the work of Jonas to implement a warning for the user when the weather is dangerous to fly the drone, and created an activity giving more details about the weather to the user. My time estimation for this sprint was correct.
+I corrected a bug crashing the application when opening a non-empty mission while no drone was connected. Then I used the work of Jonas to implement a warning for the user when the weather is dangerous to fly the drone, and created an activity giving more details about the weather to the user. My time estimation for this sprint was correct.
 
 ## Overall team
