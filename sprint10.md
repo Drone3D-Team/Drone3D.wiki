@@ -20,7 +20,7 @@ My time estimate was pretty good, but I had a bit less time this week to work on
 
 ## Jonas 
 
-This week, I made a major refractor in the app by changing MappingMission. A MappingMission now stores all the all the settings to generate the flightpath instead of the actual flightPath, in order to be able to regenerate it based on the drone specifics. I had to change the way the mission are saved, as well as the way they are ttransfered from the database in the activity that display them before launching. In the mission creation we can have a preview of the path for a default drone if we have no drone connected. Then in itinerary show we regenerate the flightpath either with the connected drone or with a default one. In case of the default drone, we can't  launch the mission. I updated then corresponding tests. Finally I added an edit button to be able to edit a mission and save it as a new one. This part of the plan to improve the flow of the app. The next sprint I’ll create the inverse path. Overall this a great week, we were afraid that this changed would take too much time for two persons, but I ended up being able to complete it in one 6h.
+This week, I made a major refactor in the app by changing MappingMission. A MappingMission now stores all the settings to generate the flightpath instead of the actual flightPath, in order to be able to regenerate it based on the drone specifics. I had to change the way the mission are saved, as well as the way they are transfered from the database in the activity that display them before launching. In the mission creation we can have a preview of the path for a default drone if we have no drone connected. Then in itinerary show we regenerate the flightpath either with the connected drone or with a default one. In case of the default drone, we can't  launch the mission. I updated then corresponding tests. Finally I added an edit button to be able to edit a mission and save it as a new one. This part of the plan to improve the flow of the app. The next sprint I’ll create the inverse path. Overall this a great week, we were afraid that this changed would take too much time for two persons, but I ended up being able to complete it in one 6h.
 
 
 ## José
@@ -35,3 +35,6 @@ Then I added the user location on three activities that didn't have it, and made
 Finally I made a check to pause the mission if the drone is too far from the user.
 
 ## Overall team
+
+This week, we worked on fishing some tasks that were not done in details in some activities and making the app a bit more user-friendly. In that purpose, we also decided to let the user have a preview of the mission he is creating by letting some default values if no drone is connected. We also refactored the app so that the database stores the area and all the data to create a mission instead of the mission themselves, because they depend on the drone and our previous implementation didn't make sense anymore.
+We also worked on the activity to fetch and show the photos which is the last important feature we really want to add in our app.
