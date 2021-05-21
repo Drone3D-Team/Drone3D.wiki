@@ -16,6 +16,9 @@ My time estimate was pretty good, but I had a bit less time this week to work on
 
 ## Jonas 
 
+This week, I made a major refractor in the app by changing MappingMission. A MappingMission now stores all the all the settings to generate the flightpath instead of the actual flightPath, in order to be able to regenerate it based on the drone specifics. I had to change the way the mission are saved, as well as the way they are ttransfered from the database in the activity that display them before launching. In the mission creation we can have a preview of the path for a default drone if we have no drone connected. Then in itinerary show we regenerate the flightpath either with the connected drone or with a default one. In case of the default drone, we can't  launch the mission. I updated then corresponding tests. Finally I added an edit button to be able to edit a mission and save it as a new one. This part of the plan to improve the flow of the app. The next sprint I’ll create the inverse path. Overall this a great week, we were afraid that this changed would take too much time for two persons, but I ended up being able to complete it in one 6h.
+
+
 ## José
 
 ## Nicolas 
