@@ -1,6 +1,6 @@
 Welcome to the Drone3D wiki!
 
-This wiki contains summaries for each sprint.  
+This wiki contains summaries for each sprint:  
 [Sprint 1](./sprint1)  
 [Sprint 2](./sprint2)  
 [Sprint 3](./sprint3)  
