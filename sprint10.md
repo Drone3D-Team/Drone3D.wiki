@@ -25,6 +25,8 @@ This week, I made a major refractor in the app by changing MappingMission. A Map
 
 ## José
 
+This week I had to implement a service that retrieves photos from the drone. After finding out how to get the capture infos from the drone, I wrote the DronePhotos service. I struggled to write it because I knew nothing to singles, flowables or coroutines and I had to learn them to write it. Then when I had to write the tests, I spent a lot of time trying to figure out how I could correctly check if the returned image was correct. I tried comparing it to some that I saved locally but for some reason, even though they are the same image, they didn't have the same size. I ended up downloading from the image same link that the service uses and comparing the two. I did not have to time to finish testing the other functions.
+
 ## Nicolas 
 
 This week I worked on multiple small improvements on the app.
