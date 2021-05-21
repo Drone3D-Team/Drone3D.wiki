@@ -3,6 +3,10 @@
 ## Antoine
 
 ## Gabriel
+I started the week by creating the mission start activity which displays a loading screen when a mission starts.
+I did not got any meaningful issues but I spent a lot more time than expected on the refinement so I split my second task to have my 8 hours of work for the week.
+
+For the second task, creating an activity that displays some pictures that the drone took once a mission is finished, I focused on the UI itself and I will link it to the pictures service on the next sprint.
 
 ## Loïc (Scrum Master)
 
