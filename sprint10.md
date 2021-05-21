@@ -16,4 +16,9 @@ My time estimate was pretty good, but I had a bit less time this week to work on
 
 ## Nicolas 
 
+This week I worked on multiple small improvements on the app.
+I first updated the display of the visibility distance in WeatherInfoActivity to make the metric change depending on the distance.
+Then I added the user location on three activities that didn't have it, and made so that the map could zoom on the user location in OfflineMapActivity.
+Finally I made a check to pause the mission if the drone is too far from the user.
+
 ## Overall team
