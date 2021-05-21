@@ -2,6 +2,10 @@
 
 ## Antoine
 
+This week I had two main tasks. The first one consisted in providing a default mapping mission if no drone is connected. To build this mapping mission, the camera properties of a default drone where used. The second task was to propagate through all the activities the drone's camera orientation and the drone's altitude. This last task involved changing many activities and tests and took more time than expected to correct all the tests.
+ 
+Overall I properly managed my time but due to a lot of work only managed to create my PR on Thursday.
+
 ## Gabriel
 I started the week by creating the mission start activity which displays a loading screen when a mission starts.
 I did not get any meaningful issues, but I spent a lot more time than expected on the refinement, so I split my second task to have my 8 hours of work for the week.
