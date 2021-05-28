@@ -2,6 +2,8 @@
 
 ## Antoine (Scrum Master)
 
+This sprint was centerer around cleaning the code and solving diverse bugs that remained in the application. As a result, I was assigned to solving 3 bugs for this sprint. The first 2 bugs were relatively easy to solve and greatly improved the usability of the application such as an auto-search in the mapping mission search bar and an auto signup/login when for the user to login as soon as the password is entered. The third bug was a bit tougher to solve and was causing the app to forget the users locally saved mapping mission when the app was hard-reset. Solving it only required a single line of code at the right place but making the tests pass with this modification was a whole other issue.  Thanks to trial and error and the joint help of Gabriel and Jonas, we managed to close this issue properly. Overall, I spent a little less time than my 8 hours but I am very happy with the usability changes my bug solving had.
+
 ## Gabriel
 
 ## Loïc 
@@ -15,3 +17,4 @@ I'm happy with the final result of the frontend of the app. However, I would hav
 ## Nicolas 
 
 ## Overall team
+This week tasks were all centered around increasing the usability of the app and its look. This involved great modifications in the UI as well as well as solving the remaining bugs in the application. Furthermore, we also added the possibility for the user to see few of the pictures taken by the drone. Those changes had a consequent impact on the app's look and usability and we now feel that we have a great app to presents. Each member of the team managed to finish his tasks in time which is great knowing how much outside work they have at the end of this semester.
