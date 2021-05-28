@@ -16,7 +16,12 @@ I'm happy with the final result of the frontend of the app. However, I would hav
 
 I had to fix a bug were the connect/disconnect drone button on the main menu switches is position with manage offline map. I was able to fix it easily. Then I finished the tests for DronePhotos so that we could use this service to create an activity that displays the photos. I wanted to do a 3D reconstruction with the drone photos but there was a problem with the camera angle which was too high and I still didn't a correct angle that works well.
 
-## Nicolas 
+## Nicolas
+
+I first corrected a small bug stopping the drone from going far from the user if it was simulated, because it could be counter productive to have a simulated drone stopped while the simulated drone is not necessarilly far from the drone.
+Then I changed the home icon on the MissionInProgressActivity.
+Finally I created a logo for our app.
+Overall the time was well estimated, but creating the logo took me less time than I thought it would.
 
 ## Overall team
 This week tasks were all centered around increasing the usability of the app and its look. This involved great modifications in the UI as well as well as solving the remaining bugs in the application. Furthermore, we also added the possibility for the user to see few of the pictures taken by the drone. Those changes had a consequent impact on the app's look and usability and we now feel that we have a great app to presents. Each member of the team managed to finish his tasks in time which is great knowing how much outside work they have at the end of this semester.
