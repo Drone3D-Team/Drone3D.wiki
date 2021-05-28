@@ -12,6 +12,8 @@ I'm happy with the final result of the frontend of the app. However, I would hav
 
 ## Jonas 
 
+This week I started by the last setp needed to improve the flow of the app. I created a direct link between mission creation and actvity to launch the mission. I had a few surprises with the tests, so it took more time than expected. Then I added a maximal size the area to map. I updated the readme to explain more about the app. I did a second PR about the readme at the end of the sprint to add screenshot I had to wait on the UI refactor to take them. Finally I helped Antoine to fix the database bug. I then took some extra time to fix all know the bugs of the app with the help of Gabriel and Antoine. So this last sprint sum up the project, time consuming but thrilling.
+
 ## José
 
 I had to fix a bug were the connect/disconnect drone button on the main menu switches is position with manage offline map. I was able to fix it easily. Then I finished the tests for DronePhotos so that we could use this service to create an activity that displays the photos. I wanted to do a 3D reconstruction with the drone photos but there was a problem with the camera angle which was too high and I still didn't a correct angle that works well.
