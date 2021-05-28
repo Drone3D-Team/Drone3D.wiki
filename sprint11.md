@@ -14,6 +14,8 @@ I'm happy with the final result of the frontend of the app. However, I would hav
 
 ## José
 
+I had to fix a bug were the connect/disconnect drone button on the main menu switches is position with manage offline map. I was able to fix it easily. Then I finished the tests for DronePhotos so that we could use this service to create an activity that displays the photos. I wanted to do a 3D reconstruction with the drone photos but there was a problem with the camera angle which was too high and I still didn't a correct angle that works well.
+
 ## Nicolas 
 
 ## Overall team
