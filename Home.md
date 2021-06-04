@@ -12,3 +12,4 @@ This wiki contains summaries for each sprint:
 [Sprint 9](./sprint9)  
 [Sprint 10](./sprint10)  
 [Sprint 11](./sprint11)  
+[Sprint 12](./sprint12)  
