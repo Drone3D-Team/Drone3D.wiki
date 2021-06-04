@@ -1,0 +1,1 @@
+For the last week of the project, we created a trailer video for the app. We built a first release version for Drone3D. Have fun with it !
